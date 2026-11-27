@@ -9,7 +9,7 @@
       "files": [
         {
           "fileType": "anndata.zarr",
-          "url": "https://idelvalle.github.io/Spatial_sharing_Sinead/Hrv129_testis_epididymis_17wpc/A/0/d4ec80ab-d36d-48e5-aee0-1ccf6f173b29.adata.zarr",
+          "url": "https://idelvalle.github.io/Spatial_sharing_Sinead/Hrv129_testis_epididymis_17wpc/A/0/23db4d69-a7d3-4d54-8723-ea6cb07d6405.adata.zarr",
           "options": {
             "obsSpots": {
               "path": "obsm/X_spatial"
@@ -72,7 +72,7 @@
         },
         {
           "fileType": "image.ome-zarr",
-          "url": "https://idelvalle.github.io/Spatial_sharing_Sinead/Hrv129_testis_epididymis_17wpc/A/1/550cc579-0203-46fc-9041-6f4bbf68c411.ome.zarr"
+          "url": "https://idelvalle.github.io/Spatial_sharing_Sinead/Hrv129_testis_epididymis_17wpc/A/1/a9974ea1-5088-4968-8386-de0ea9dc3769.ome.zarr"
         }
       ]
     }
